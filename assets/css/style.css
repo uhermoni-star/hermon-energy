@@ -175,3 +175,5 @@ details p{margin-top:.75rem;color:var(--slate)}
   .footer-row{flex-direction:column;gap:.25rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+.nowrap{white-space:nowrap}
